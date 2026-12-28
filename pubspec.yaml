@@ -1,0 +1,26 @@
+name: sky_music
+description: SKY MUSIC cross-platform music listening app prototype.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  just_audio: ^0.9.42
+  audio_session: ^0.1.21
+  on_audio_query: ^2.9.0
+  shared_preferences: ^2.3.2
+  supabase_flutter: ^2.8.0
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
